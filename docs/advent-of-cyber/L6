@@ -1,0 +1,88 @@
+1. Lab Overview
+Lab name - hLLM Alone
+
+
+Platform: TryHackMe
+
+
+Date completed- 18Dec2026
+
+
+Objective-
+1) Explain how a large language model generates text
+2) Define the concept of next-token prediction
+3) Use an LLM for security research and email analysis
+
+
+2. Scenario
+What happened?
+McSkidy has been alone in Wareville since Day 3. The SOC hall is running. The alerts are stacking up.how did that email fool everyone?  a single phishing campaign, with every email perfectly personalised by name, role, and manager, emptied the whole town in a morning.
+
+What security issue were you investigating?
+
+
+3. Tools Used
+- Splunk / Wireshark / Sysmon / Windows Event Viewer etc.
+4. Investigation Process
+What did you investigate?
+
+
+What logs or evidence did you examine?
+
+
+What queries or filters did you use?
+
+
+What did you observe?
+
+
+5. Findings
+Suspicious IP addresses (where appropriate)
+
+
+File hashes
+
+
+Suspicious processes
+
+
+Relevant event IDs
+
+
+Indicators of compromise (IOCs)
+
+
+6. MITRE ATT&CK Mapping
+Relevant tactic
+
+
+Relevant technique
+
+
+Technique ID, if identified
+
+
+7. Conclusion
+Was the activity malicious or benign?
+
+
+What was the impact?
+
+
+What would you recommend to the security team?
+
+
+8. Evidence
+Screenshots of your investigation
+
+
+
+
+SIEM queries
+
+
+Relevant log snippets
+
+
+Findings and timeline
+
